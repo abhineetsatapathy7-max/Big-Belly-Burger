@@ -6,7 +6,6 @@
   --white: #fff;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
 body { margin: 0; font-family: 'Nunito', Arial, sans-serif; background: var(--bun); color: var(--charcoal); line-height: 1.7; }
 h1, h2, h3 { font-family: 'Bowlby One', Arial, sans-serif; font-weight: 400; margin: 0; }
 h1, .page-section > h1 { color: var(--ketchup); text-align: center; font-size: 34px; margin-bottom: 10px; }
