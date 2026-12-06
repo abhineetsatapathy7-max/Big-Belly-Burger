@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Online | Big Belly Burger</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">🍔 Big Belly Burger</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="order.html" aria-current="page">Order</a><a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-section">
+      <h1>Order Online</h1>
+      <p class="sub">Fill in the form and we will deliver hot burgers to your door.</p>
+      <form id="order-form" class="form-card">
+        <label for="cust-name">Full name</label><input type="text" id="cust-name" name="name" placeholder="Enter your name" autocomplete="name" required>
+        <label for="cust-phone">Phone number</label><input type="tel" id="cust-phone" name="phone" placeholder="Enter your phone number" autocomplete="tel" pattern="[0-9+() -]{7,20}" required>
+        <label for="burger-choice">Your item</label>
+        <select id="burger-choice" name="item" required>
+          <option value="classic">The Classic Belly Buster (₹199)</option>
+          <option value="volcano">Spicy Volcano Burger (₹229)</option>
+          <option value="veggie">Crispy Veggie Delight (₹169)</option>
+          <option value="fries">Loaded Cheesy Fries (₹119)</option>
+        </select>
+        <label for="quantity">Quantity</label><input type="number" id="quantity" name="quantity" value="1" min="1" max="20" required>
+        <label for="address">Delivery address</label><textarea id="address" name="address" rows="3" placeholder="Enter your full street address" required></textarea>
+        <button type="submit">Place my order 🍔</button>
+      </form>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 Big Belly Burger. Created for Web Development Project.</p></footer>
+</body>
+</html>
